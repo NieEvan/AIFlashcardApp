@@ -1,0 +1,7 @@
+packages:
+  - "shared"
+  - "frontend"
+  - "ios"
+
+onlyBuiltDependencies:
+  - esbuild

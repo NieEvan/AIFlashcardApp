@@ -1,0 +1,30 @@
+{
+  "name": "@studying-app/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types/index.ts",
+    "./api": "./src/api/index.ts",
+    "./hooks": "./src/hooks/index.ts",
+    "./store": "./src/store/index.ts",
+    "./srs": "./src/srs/index.ts",
+    "./utils": "./src/utils/index.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.60.0",
+    "date-fns": "^4.0.0",
+    "ts-fsrs": "^4.0.0",
+    "zustand": "^5.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "~5.6.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@studying-app/shared": ["../shared/src"],
+      "@studying-app/shared/*": ["../shared/src/*"]
+    }
+  },
+  "include": ["src"]
+}

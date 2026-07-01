@@ -1,0 +1,11 @@
+{
+  "name": "studying-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI-powered studying application",
+  "scripts": {
+    "dev:frontend": "pnpm --filter studying-app-frontend dev",
+    "build:frontend": "pnpm --filter studying-app-frontend build",
+    "dev:backend": "cd backend && uvicorn app.main:app --reload --host 127.0.0.1 --port 8000"
+  }
+}
